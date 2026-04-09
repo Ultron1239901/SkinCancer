@@ -1,0 +1,7 @@
+melanoma
+basal_cell_carcinoma
+benign_keratosis
+dermatofibroma
+melanocytic_nevus
+vascular_lesion
+actinic_keratosis
